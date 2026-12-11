@@ -1,0 +1,2 @@
+name: catch2
+description: a modern, c++-native, test framework for unit-tests, tdd and bdd - using c++14, c++17 and later (c++11 support is in v2.x branch, and c++03 on the catch1.x branch)
