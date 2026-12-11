@@ -18,3 +18,6 @@ libraries:
   nemtrif:
   - name: utfcpp
     description: utf-8 with c++ in a portable way
+  diligentgraphics:
+  - name: diligentcore
+    description: a modern cross-platform low-level graphics api
