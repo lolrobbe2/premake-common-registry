@@ -18,3 +18,6 @@ libraries:
   nemtrif:
   - name: utfcpp
     description: utf-8 with c++ in a portable way
+  asmjit:
+  - name: asmjit
+    description: low-latency machine code generation
